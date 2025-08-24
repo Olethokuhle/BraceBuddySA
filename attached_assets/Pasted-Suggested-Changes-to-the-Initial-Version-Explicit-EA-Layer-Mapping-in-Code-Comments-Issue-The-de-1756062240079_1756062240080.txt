@@ -1,0 +1,35 @@
+Suggested Changes to the Initial Version
+
+Explicit EA Layer Mapping in Code Comments:
+
+Issue: The description doesn’t explicitly tie the code structure to EA layers (Business, Application, Data, Technology), which is critical for lecturer feedback on EA depth.
+Change: Add comments in the Replit code to map components to EA layers (e.g., // Business Layer: User Interface). This clarifies alignment with the flowchart and justifies the architecture.
+Impact: Strengthens EA compliance without changing functionality.
+
+
+Add Multilingual Placeholder:
+
+Issue: The description mentions cultural context (e.g., biltong-related pain) but not future-proofing for isiZulu/isiXhosa, which was noted in the Ethical Considerations and Reflection.
+Change: Include a mock response for a non-English query (e.g., “pain in isiZulu” → “Future support planned”) to show scalability for multilingual users.
+Impact: Addresses inclusivity, aligning with South African context.
+
+
+Error Handling for Invalid Queries:
+
+Issue: The description doesn’t mention handling invalid inputs (e.g., “random text”), which could improve user experience and robustness.
+Change: Enhance the JavaScript to display a friendly error message (e.g., “Please specify a braces issue, like ‘loose wire pain’”) for unmatched queries.
+Impact: Improves MVP usability, critical for user testing.
+
+
+Basic Logging for Debugging:
+
+Issue: No mention of logging to verify offline sync or AI routing, which helps demonstrate functionality to lecturers.
+Change: Add console.log statements for Firestore saves and mock AI outputs (e.g., “Saved to Firestore” or “NotebookLM summary: {pain_type}”).
+Impact: Makes debugging easier and shows integration clarity.
+
+
+Visual Feedback for Offline Mode:
+
+Issue: Offline support is mentioned, but the interface doesn’t indicate when it’s in offline mode.
+Change: Add a status div (e.g., “Offline Mode Active”) that updates based on Firestore’s offline persistence status.
+Impact: Demonstrates rural connectivity solution visibly.
